@@ -16,7 +16,7 @@ const NumAleatorio: React.FC = () => {
   
   return (
     <div className="flex flex-col items-center justify-center p-4">
-      <h2 className="text-2xl font-bold mb-4">Generador de Números Aleatoriosss</h2>
+      <h2 className="text-2xl font-bold mb-4">Generador de Números Aleatorios</h2>
       <button
         onClick={generateRandomNumber}
         className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">

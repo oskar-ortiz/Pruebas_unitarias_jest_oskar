@@ -5,6 +5,9 @@ export default function Footer() {
         © {new Date().getFullYear()} <span className="font-semibold text-gray-900 dark:text-white">Diery Alejandro Valencia Itacual</span> ·
         <a href="https://www.linkedin.com/in/diery-valencia/" className="hover:underline hover:text-blue-600 dark:hover:text-blue-400 ml-1">Linkedin</a>
       </p>
+      <p>
+        <a href="https://github.com/DieryValencia" className="hover:underline hover:text-blue-600 dark:hover:text-blue-400">GitHub</a>
+      </p>
     </footer>
   );
 }
